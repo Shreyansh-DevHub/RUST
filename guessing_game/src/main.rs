@@ -2,8 +2,6 @@ use rand::RngExt;
 use std::io;
 use std::cmp::Ordering;
 
-
-
 fn main() 
 {
     println!("guess the number");
